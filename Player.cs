@@ -21,11 +21,13 @@ public partial class Player : CharacterBody2D
         velocity.Y = 0;
     }
 
-      if (IsOnFloor())
-    {
-        velocity.X = SPEED;
-    }
+        if (IsOnFloor())
+        {
+            velocity.X = SPEED;
+        }
         // 应用速度到角色
+        
+        
         Velocity = velocity;
         MoveAndSlide();
     }
