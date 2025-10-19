@@ -13,7 +13,8 @@ public partial class Player : CharacterBody2D
     public override void _PhysicsProcess(double delta)
     {
         if (!IsOnFloor())
-    {
+        {
+        
         velocity.Y += GRAVITY * (float)delta;
     }
     else
