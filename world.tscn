@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=4 uid="uid://buc5twqd5ygmc"]
+
+[ext_resource type="Texture2D" uid="uid://6eckhf6hnumm" path="res://picture/offline-sprite-2x.png" id="1_rwb61"]
+[ext_resource type="PackedScene" uid="uid://bu1bf0dr7a3jo" path="res://player.tscn" id="2_r1qvn"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nmq1r"]
+texture = ExtResource("1_rwb61")
+17:7/0 = 0
+17:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:7/0 = 0
+19:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+23:7/0 = 0
+23:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_0kcdd"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_nmq1r")
+
+[node name="World" type="Node2D"]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAA0AAAARAAcAAAABAA0AAAARAAcAAAACAA0AAAARAAcAAAADAA0AAAARAAcAAAAEAA0AAAARAAcAAAAFAA0AAAARAAcAAAAGAA0AAAARAAcAAAAHAA0AAAARAAcAAAAIAA0AAAARAAcAAAAJAA0AAAARAAcAAAAKAA0AAAARAAcAAAALAA0AAAARAAcAAAAMAA0AAAARAAcAAAANAA0AAAARAAcAAAABAAwAAAARAAYAAAACAAwAAAARAAYAAAADAAwAAAARAAYAAAAEAAwAAAARAAYAAAAFAAwAAAARAAYAAAAGAAwAAAARAAYAAAAHAAwAAAARAAYAAAA=")
+tile_set = SubResource("TileSet_0kcdd")
+
+[node name="Player" parent="." instance=ExtResource("2_r1qvn")]
+position = Vector2(33, 190)
