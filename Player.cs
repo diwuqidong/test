@@ -27,7 +27,7 @@ public partial class Player : CharacterBody2D
         }
         // 应用速度到角色
         
-        
+
         Velocity = velocity;
         MoveAndSlide();
     }
